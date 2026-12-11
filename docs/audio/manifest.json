@@ -1,0 +1,2612 @@
+{
+  "version": 5,
+  "purpose": "家庭试用原型合成语音；儿童理解及教学适切性仍待真人评审。",
+  "source": "Microsoft Edge neural speech service through edge-tts 7.4.2; local playback of generated assets.",
+  "privacy": "Only authored non-personal prompt text was synthesized. No child audio was collected or uploaded.",
+  "prompts": {
+    "opening-welcome": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "欢迎来到硬核萌趣小熊单词花园。小朋友，我们出发吧！",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "opening-welcome.mp3"
+    },
+    "welcome": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "你好，欢迎来到单词花园。先选一个喜欢的主题，再从自己的小关卡开始，和老师一起认识新单词吧。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "welcome.mp3"
+    },
+    "listen": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "听一听英文，再点一点，找到对应的图片。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "listen.mp3"
+    },
+    "learn-guide": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "先看图片，再点一下，听清它的英文名字。你愿意的话，也可以跟着老师说一遍。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "learn-guide.mp3"
+    },
+    "memory": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "我们刚刚认识了这几个单词。现在听一听，试着找到对应的图片。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "memory.mp3"
+    },
+    "try-again": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "没关系，我们再听一遍，慢慢来。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "try-again.mp3"
+    },
+    "good-job": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "找到了。我们继续认识下一个吧。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "good-job.mp3"
+    },
+    "finished": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "这一关的小活动结束了。我们可以先休息一下，再一起认识新的单词朋友。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "finished.mp3"
+    },
+    "baseline": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "先试着找一找，不知道也没关系哦。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "baseline.mp3"
+    },
+    "check": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "现在换一组图片，听清英文，再自己试一试。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "check.mp3"
+    },
+    "delayed": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "很高兴又见到你。我们先试一试，看看还记得哪些单词。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "delayed.mp3"
+    },
+    "together": {
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "text": "没关系，我们一起看看。",
+      "rate": "-8%",
+      "pitch": "+0Hz",
+      "file": "together.mp3"
+    },
+    "one": {
+      "voice": "en-US-JennyNeural",
+      "text": "One.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "one.mp3"
+    },
+    "this-one": {
+      "voice": "en-US-JennyNeural",
+      "text": "One.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-one.mp3"
+    },
+    "give-one": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find one.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-one.mp3"
+    },
+    "two": {
+      "voice": "en-US-JennyNeural",
+      "text": "Two.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "two.mp3"
+    },
+    "this-two": {
+      "voice": "en-US-JennyNeural",
+      "text": "Two.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-two.mp3"
+    },
+    "give-two": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find two.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-two.mp3"
+    },
+    "three": {
+      "voice": "en-US-JennyNeural",
+      "text": "Three.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "three.mp3"
+    },
+    "this-three": {
+      "voice": "en-US-JennyNeural",
+      "text": "Three.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-three.mp3"
+    },
+    "give-three": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find three.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-three.mp3"
+    },
+    "four": {
+      "voice": "en-US-JennyNeural",
+      "text": "Four.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "four.mp3"
+    },
+    "this-four": {
+      "voice": "en-US-JennyNeural",
+      "text": "Four.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-four.mp3"
+    },
+    "give-four": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find four.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-four.mp3"
+    },
+    "five": {
+      "voice": "en-US-JennyNeural",
+      "text": "Five.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "five.mp3"
+    },
+    "this-five": {
+      "voice": "en-US-JennyNeural",
+      "text": "Five.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-five.mp3"
+    },
+    "give-five": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find five.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-five.mp3"
+    },
+    "six": {
+      "voice": "en-US-JennyNeural",
+      "text": "Six.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "six.mp3"
+    },
+    "this-six": {
+      "voice": "en-US-JennyNeural",
+      "text": "Six.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-six.mp3"
+    },
+    "give-six": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find six.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-six.mp3"
+    },
+    "seven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Seven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "seven.mp3"
+    },
+    "this-seven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Seven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-seven.mp3"
+    },
+    "give-seven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find seven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-seven.mp3"
+    },
+    "eight": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eight.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "eight.mp3"
+    },
+    "this-eight": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eight.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-eight.mp3"
+    },
+    "give-eight": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find eight.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-eight.mp3"
+    },
+    "nine": {
+      "voice": "en-US-JennyNeural",
+      "text": "Nine.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "nine.mp3"
+    },
+    "this-nine": {
+      "voice": "en-US-JennyNeural",
+      "text": "Nine.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-nine.mp3"
+    },
+    "give-nine": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find nine.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-nine.mp3"
+    },
+    "ten": {
+      "voice": "en-US-JennyNeural",
+      "text": "Ten.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "ten.mp3"
+    },
+    "this-ten": {
+      "voice": "en-US-JennyNeural",
+      "text": "Ten.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-ten.mp3"
+    },
+    "give-ten": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find ten.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-ten.mp3"
+    },
+    "eleven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eleven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "eleven.mp3"
+    },
+    "this-eleven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eleven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-eleven.mp3"
+    },
+    "give-eleven": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find eleven.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-eleven.mp3"
+    },
+    "twelve": {
+      "voice": "en-US-JennyNeural",
+      "text": "Twelve.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "twelve.mp3"
+    },
+    "this-twelve": {
+      "voice": "en-US-JennyNeural",
+      "text": "Twelve.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-twelve.mp3"
+    },
+    "give-twelve": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find twelve.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-twelve.mp3"
+    },
+    "thirteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Thirteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "thirteen.mp3"
+    },
+    "this-thirteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Thirteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-thirteen.mp3"
+    },
+    "give-thirteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find thirteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-thirteen.mp3"
+    },
+    "fourteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Fourteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "fourteen.mp3"
+    },
+    "this-fourteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Fourteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-fourteen.mp3"
+    },
+    "give-fourteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find fourteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-fourteen.mp3"
+    },
+    "fifteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Fifteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "fifteen.mp3"
+    },
+    "this-fifteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Fifteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-fifteen.mp3"
+    },
+    "give-fifteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find fifteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-fifteen.mp3"
+    },
+    "sixteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sixteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "sixteen.mp3"
+    },
+    "this-sixteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sixteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-sixteen.mp3"
+    },
+    "give-sixteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find sixteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-sixteen.mp3"
+    },
+    "seventeen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Seventeen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "seventeen.mp3"
+    },
+    "this-seventeen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Seventeen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-seventeen.mp3"
+    },
+    "give-seventeen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find seventeen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-seventeen.mp3"
+    },
+    "eighteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eighteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "eighteen.mp3"
+    },
+    "this-eighteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eighteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-eighteen.mp3"
+    },
+    "give-eighteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find eighteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-eighteen.mp3"
+    },
+    "nineteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Nineteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "nineteen.mp3"
+    },
+    "this-nineteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Nineteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-nineteen.mp3"
+    },
+    "give-nineteen": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find nineteen.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-nineteen.mp3"
+    },
+    "twenty": {
+      "voice": "en-US-JennyNeural",
+      "text": "Twenty.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "twenty.mp3"
+    },
+    "this-twenty": {
+      "voice": "en-US-JennyNeural",
+      "text": "Twenty.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-twenty.mp3"
+    },
+    "give-twenty": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find twenty.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-twenty.mp3"
+    },
+    "letter-a": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter A.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-a.mp3"
+    },
+    "this-letter-a": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter A.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-a.mp3"
+    },
+    "give-letter-a": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter A.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-a.mp3"
+    },
+    "letter-b": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter B.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-b.mp3"
+    },
+    "this-letter-b": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter B.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-b.mp3"
+    },
+    "give-letter-b": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter B.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-b.mp3"
+    },
+    "letter-c": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter C.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-c.mp3"
+    },
+    "this-letter-c": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter C.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-c.mp3"
+    },
+    "give-letter-c": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter C.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-c.mp3"
+    },
+    "letter-d": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter D.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-d.mp3"
+    },
+    "this-letter-d": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter D.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-d.mp3"
+    },
+    "give-letter-d": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter D.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-d.mp3"
+    },
+    "letter-e": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter E.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-e.mp3"
+    },
+    "this-letter-e": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter E.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-e.mp3"
+    },
+    "give-letter-e": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter E.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-e.mp3"
+    },
+    "letter-f": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter F.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-f.mp3"
+    },
+    "this-letter-f": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter F.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-f.mp3"
+    },
+    "give-letter-f": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter F.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-f.mp3"
+    },
+    "letter-g": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter G.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-g.mp3"
+    },
+    "this-letter-g": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter G.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-g.mp3"
+    },
+    "give-letter-g": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter G.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-g.mp3"
+    },
+    "letter-h": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter H.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-h.mp3"
+    },
+    "this-letter-h": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter H.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-h.mp3"
+    },
+    "give-letter-h": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter H.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-h.mp3"
+    },
+    "letter-i": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter I.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-i.mp3"
+    },
+    "this-letter-i": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter I.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-i.mp3"
+    },
+    "give-letter-i": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter I.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-i.mp3"
+    },
+    "letter-j": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter J.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-j.mp3"
+    },
+    "this-letter-j": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter J.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-j.mp3"
+    },
+    "give-letter-j": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter J.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-j.mp3"
+    },
+    "letter-k": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter K.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-k.mp3"
+    },
+    "this-letter-k": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter K.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-k.mp3"
+    },
+    "give-letter-k": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter K.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-k.mp3"
+    },
+    "letter-l": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter L.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-l.mp3"
+    },
+    "this-letter-l": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter L.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-l.mp3"
+    },
+    "give-letter-l": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter L.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-l.mp3"
+    },
+    "letter-m": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter M.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-m.mp3"
+    },
+    "this-letter-m": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter M.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-m.mp3"
+    },
+    "give-letter-m": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter M.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-m.mp3"
+    },
+    "letter-n": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter N.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-n.mp3"
+    },
+    "this-letter-n": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter N.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-n.mp3"
+    },
+    "give-letter-n": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter N.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-n.mp3"
+    },
+    "letter-o": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter O.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-o.mp3"
+    },
+    "this-letter-o": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter O.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-o.mp3"
+    },
+    "give-letter-o": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter O.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-o.mp3"
+    },
+    "letter-p": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter P.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-p.mp3"
+    },
+    "this-letter-p": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter P.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-p.mp3"
+    },
+    "give-letter-p": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter P.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-p.mp3"
+    },
+    "letter-q": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter Q.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-q.mp3"
+    },
+    "this-letter-q": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter Q.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-q.mp3"
+    },
+    "give-letter-q": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter Q.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-q.mp3"
+    },
+    "letter-r": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter R.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-r.mp3"
+    },
+    "this-letter-r": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter R.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-r.mp3"
+    },
+    "give-letter-r": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter R.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-r.mp3"
+    },
+    "letter-s": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter S.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-s.mp3"
+    },
+    "this-letter-s": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter S.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-s.mp3"
+    },
+    "give-letter-s": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter S.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-s.mp3"
+    },
+    "letter-t": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter T.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "letter-t.mp3"
+    },
+    "this-letter-t": {
+      "voice": "en-US-JennyNeural",
+      "text": "The letter T.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-letter-t.mp3"
+    },
+    "give-letter-t": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the letter T.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-letter-t.mp3"
+    },
+    "red": {
+      "voice": "en-US-JennyNeural",
+      "text": "Red.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "red.mp3"
+    },
+    "this-red": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is red.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-red.mp3"
+    },
+    "give-red": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find red.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-red.mp3"
+    },
+    "yellow": {
+      "voice": "en-US-JennyNeural",
+      "text": "Yellow.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "yellow.mp3"
+    },
+    "this-yellow": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is yellow.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-yellow.mp3"
+    },
+    "give-yellow": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find yellow.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-yellow.mp3"
+    },
+    "blue": {
+      "voice": "en-US-JennyNeural",
+      "text": "Blue.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "blue.mp3"
+    },
+    "this-blue": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is blue.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-blue.mp3"
+    },
+    "give-blue": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find blue.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-blue.mp3"
+    },
+    "green": {
+      "voice": "en-US-JennyNeural",
+      "text": "Green.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "green.mp3"
+    },
+    "this-green": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is green.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-green.mp3"
+    },
+    "give-green": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find green.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-green.mp3"
+    },
+    "orange-color": {
+      "voice": "en-US-JennyNeural",
+      "text": "Orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "orange-color.mp3"
+    },
+    "this-orange-color": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-orange-color.mp3"
+    },
+    "give-orange-color": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-orange-color.mp3"
+    },
+    "purple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Purple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "purple.mp3"
+    },
+    "this-purple": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is purple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-purple.mp3"
+    },
+    "give-purple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find purple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-purple.mp3"
+    },
+    "pink": {
+      "voice": "en-US-JennyNeural",
+      "text": "Pink.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "pink.mp3"
+    },
+    "this-pink": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is pink.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-pink.mp3"
+    },
+    "give-pink": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find pink.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-pink.mp3"
+    },
+    "black": {
+      "voice": "en-US-JennyNeural",
+      "text": "Black.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "black.mp3"
+    },
+    "this-black": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is black.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-black.mp3"
+    },
+    "give-black": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find black.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-black.mp3"
+    },
+    "white": {
+      "voice": "en-US-JennyNeural",
+      "text": "White.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "white.mp3"
+    },
+    "this-white": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is white.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-white.mp3"
+    },
+    "give-white": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find white.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-white.mp3"
+    },
+    "brown": {
+      "voice": "en-US-JennyNeural",
+      "text": "Brown.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "brown.mp3"
+    },
+    "this-brown": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is brown.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-brown.mp3"
+    },
+    "give-brown": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find brown.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-brown.mp3"
+    },
+    "circle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Circle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "circle.mp3"
+    },
+    "this-circle": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a circle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-circle.mp3"
+    },
+    "give-circle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the circle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-circle.mp3"
+    },
+    "square": {
+      "voice": "en-US-JennyNeural",
+      "text": "Square.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "square.mp3"
+    },
+    "this-square": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a square.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-square.mp3"
+    },
+    "give-square": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the square.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-square.mp3"
+    },
+    "triangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Triangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "triangle.mp3"
+    },
+    "this-triangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a triangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-triangle.mp3"
+    },
+    "give-triangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the triangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-triangle.mp3"
+    },
+    "rectangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Rectangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "rectangle.mp3"
+    },
+    "this-rectangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a rectangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-rectangle.mp3"
+    },
+    "give-rectangle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the rectangle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-rectangle.mp3"
+    },
+    "oval": {
+      "voice": "en-US-JennyNeural",
+      "text": "Oval.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "oval.mp3"
+    },
+    "this-oval": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is an oval.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-oval.mp3"
+    },
+    "give-oval": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the oval.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-oval.mp3"
+    },
+    "star": {
+      "voice": "en-US-JennyNeural",
+      "text": "Star.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "star.mp3"
+    },
+    "this-star": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a star.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-star.mp3"
+    },
+    "give-star": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the star.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-star.mp3"
+    },
+    "heart": {
+      "voice": "en-US-JennyNeural",
+      "text": "Heart.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "heart.mp3"
+    },
+    "this-heart": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a heart.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-heart.mp3"
+    },
+    "give-heart": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the heart.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-heart.mp3"
+    },
+    "diamond": {
+      "voice": "en-US-JennyNeural",
+      "text": "Diamond.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "diamond.mp3"
+    },
+    "this-diamond": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a diamond.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-diamond.mp3"
+    },
+    "give-diamond": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the diamond.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-diamond.mp3"
+    },
+    "semicircle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Semicircle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "semicircle.mp3"
+    },
+    "this-semicircle": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a semicircle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-semicircle.mp3"
+    },
+    "give-semicircle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the semicircle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-semicircle.mp3"
+    },
+    "crescent": {
+      "voice": "en-US-JennyNeural",
+      "text": "Crescent.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "crescent.mp3"
+    },
+    "this-crescent": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a crescent.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-crescent.mp3"
+    },
+    "give-crescent": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the crescent.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-crescent.mp3"
+    },
+    "mom": {
+      "voice": "en-US-JennyNeural",
+      "text": "Mom.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "mom.mp3"
+    },
+    "this-mom": {
+      "voice": "en-US-JennyNeural",
+      "text": "Mom.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-mom.mp3"
+    },
+    "give-mom": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find Mom.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-mom.mp3"
+    },
+    "dad": {
+      "voice": "en-US-JennyNeural",
+      "text": "Dad.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "dad.mp3"
+    },
+    "this-dad": {
+      "voice": "en-US-JennyNeural",
+      "text": "Dad.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-dad.mp3"
+    },
+    "give-dad": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find Dad.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-dad.mp3"
+    },
+    "grandma": {
+      "voice": "en-US-JennyNeural",
+      "text": "Grandma.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "grandma.mp3"
+    },
+    "this-grandma": {
+      "voice": "en-US-JennyNeural",
+      "text": "Grandma.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-grandma.mp3"
+    },
+    "give-grandma": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find Grandma.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-grandma.mp3"
+    },
+    "grandpa": {
+      "voice": "en-US-JennyNeural",
+      "text": "Grandpa.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "grandpa.mp3"
+    },
+    "this-grandpa": {
+      "voice": "en-US-JennyNeural",
+      "text": "Grandpa.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-grandpa.mp3"
+    },
+    "give-grandpa": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find Grandpa.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-grandpa.mp3"
+    },
+    "sister": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sister.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "sister.mp3"
+    },
+    "this-sister": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sister.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-sister.mp3"
+    },
+    "give-sister": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the sister.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-sister.mp3"
+    },
+    "brother": {
+      "voice": "en-US-JennyNeural",
+      "text": "Brother.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "brother.mp3"
+    },
+    "this-brother": {
+      "voice": "en-US-JennyNeural",
+      "text": "Brother.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-brother.mp3"
+    },
+    "give-brother": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the brother.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-brother.mp3"
+    },
+    "baby": {
+      "voice": "en-US-JennyNeural",
+      "text": "Baby.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "baby.mp3"
+    },
+    "this-baby": {
+      "voice": "en-US-JennyNeural",
+      "text": "Baby.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-baby.mp3"
+    },
+    "give-baby": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the baby.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-baby.mp3"
+    },
+    "aunt": {
+      "voice": "en-US-JennyNeural",
+      "text": "Aunt.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "aunt.mp3"
+    },
+    "this-aunt": {
+      "voice": "en-US-JennyNeural",
+      "text": "Aunt.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-aunt.mp3"
+    },
+    "give-aunt": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the aunt.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-aunt.mp3"
+    },
+    "uncle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Uncle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "uncle.mp3"
+    },
+    "this-uncle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Uncle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-uncle.mp3"
+    },
+    "give-uncle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the uncle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-uncle.mp3"
+    },
+    "cousin": {
+      "voice": "en-US-JennyNeural",
+      "text": "Cousin.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "cousin.mp3"
+    },
+    "this-cousin": {
+      "voice": "en-US-JennyNeural",
+      "text": "Cousin.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-cousin.mp3"
+    },
+    "give-cousin": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the cousin.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-cousin.mp3"
+    },
+    "wake-up": {
+      "voice": "en-US-JennyNeural",
+      "text": "Wake up.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "wake-up.mp3"
+    },
+    "this-wake-up": {
+      "voice": "en-US-JennyNeural",
+      "text": "I wake up.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-wake-up.mp3"
+    },
+    "give-wake-up": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is waking up?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-wake-up.mp3"
+    },
+    "wash": {
+      "voice": "en-US-JennyNeural",
+      "text": "Wash.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "wash.mp3"
+    },
+    "this-wash": {
+      "voice": "en-US-JennyNeural",
+      "text": "I wash my hands.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-wash.mp3"
+    },
+    "give-wash": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is washing their hands?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-wash.mp3"
+    },
+    "brush": {
+      "voice": "en-US-JennyNeural",
+      "text": "Brush.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "brush.mp3"
+    },
+    "this-brush": {
+      "voice": "en-US-JennyNeural",
+      "text": "I brush my teeth.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-brush.mp3"
+    },
+    "give-brush": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is brushing their teeth?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-brush.mp3"
+    },
+    "eat": {
+      "voice": "en-US-JennyNeural",
+      "text": "Eat.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "eat.mp3"
+    },
+    "this-eat": {
+      "voice": "en-US-JennyNeural",
+      "text": "I eat.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-eat.mp3"
+    },
+    "give-eat": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is eating?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-eat.mp3"
+    },
+    "drink": {
+      "voice": "en-US-JennyNeural",
+      "text": "Drink.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "drink.mp3"
+    },
+    "this-drink": {
+      "voice": "en-US-JennyNeural",
+      "text": "I drink.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-drink.mp3"
+    },
+    "give-drink": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is drinking?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-drink.mp3"
+    },
+    "read": {
+      "voice": "en-US-JennyNeural",
+      "text": "Read.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "read.mp3"
+    },
+    "this-read": {
+      "voice": "en-US-JennyNeural",
+      "text": "I read.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-read.mp3"
+    },
+    "give-read": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is reading?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-read.mp3"
+    },
+    "play": {
+      "voice": "en-US-JennyNeural",
+      "text": "Play.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "play.mp3"
+    },
+    "this-play": {
+      "voice": "en-US-JennyNeural",
+      "text": "I play.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-play.mp3"
+    },
+    "give-play": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is playing?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-play.mp3"
+    },
+    "sit": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sit.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "sit.mp3"
+    },
+    "this-sit": {
+      "voice": "en-US-JennyNeural",
+      "text": "I sit.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-sit.mp3"
+    },
+    "give-sit": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is sitting?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-sit.mp3"
+    },
+    "stand": {
+      "voice": "en-US-JennyNeural",
+      "text": "Stand.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "stand.mp3"
+    },
+    "this-stand": {
+      "voice": "en-US-JennyNeural",
+      "text": "I stand.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-stand.mp3"
+    },
+    "give-stand": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is standing?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-stand.mp3"
+    },
+    "sleep": {
+      "voice": "en-US-JennyNeural",
+      "text": "Sleep.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "sleep.mp3"
+    },
+    "this-sleep": {
+      "voice": "en-US-JennyNeural",
+      "text": "I sleep.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-sleep.mp3"
+    },
+    "give-sleep": {
+      "voice": "en-US-JennyNeural",
+      "text": "Who is sleeping?",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-sleep.mp3"
+    },
+    "ball": {
+      "voice": "en-US-JennyNeural",
+      "text": "Ball.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "ball.mp3"
+    },
+    "this-ball": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a ball.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-ball.mp3"
+    },
+    "give-ball": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the ball.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-ball.mp3"
+    },
+    "car": {
+      "voice": "en-US-JennyNeural",
+      "text": "Car.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "car.mp3"
+    },
+    "this-car": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a car.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-car.mp3"
+    },
+    "give-car": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the car.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-car.mp3"
+    },
+    "duck": {
+      "voice": "en-US-JennyNeural",
+      "text": "Duck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "duck.mp3"
+    },
+    "this-duck": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a duck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-duck.mp3"
+    },
+    "give-duck": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the duck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-duck.mp3"
+    },
+    "doll": {
+      "voice": "en-US-JennyNeural",
+      "text": "Doll.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "doll.mp3"
+    },
+    "this-doll": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a doll.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-doll.mp3"
+    },
+    "give-doll": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the doll.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-doll.mp3"
+    },
+    "teddy": {
+      "voice": "en-US-JennyNeural",
+      "text": "Teddy.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "teddy.mp3"
+    },
+    "this-teddy": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a teddy.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-teddy.mp3"
+    },
+    "give-teddy": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the teddy.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-teddy.mp3"
+    },
+    "kite": {
+      "voice": "en-US-JennyNeural",
+      "text": "Kite.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "kite.mp3"
+    },
+    "this-kite": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a kite.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-kite.mp3"
+    },
+    "give-kite": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the kite.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-kite.mp3"
+    },
+    "blocks": {
+      "voice": "en-US-JennyNeural",
+      "text": "Blocks.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "blocks.mp3"
+    },
+    "this-blocks": {
+      "voice": "en-US-JennyNeural",
+      "text": "These are blocks.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-blocks.mp3"
+    },
+    "give-blocks": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the blocks.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-blocks.mp3"
+    },
+    "robot": {
+      "voice": "en-US-JennyNeural",
+      "text": "Robot.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "robot.mp3"
+    },
+    "this-robot": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a robot.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-robot.mp3"
+    },
+    "give-robot": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the robot.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-robot.mp3"
+    },
+    "train": {
+      "voice": "en-US-JennyNeural",
+      "text": "Train.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "train.mp3"
+    },
+    "this-train": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a train.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-train.mp3"
+    },
+    "give-train": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the train.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-train.mp3"
+    },
+    "puzzle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Puzzle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "puzzle.mp3"
+    },
+    "this-puzzle": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a puzzle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-puzzle.mp3"
+    },
+    "give-puzzle": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the puzzle.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-puzzle.mp3"
+    },
+    "balloon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Balloon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "balloon.mp3"
+    },
+    "this-balloon": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a balloon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-balloon.mp3"
+    },
+    "give-balloon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the balloon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-balloon.mp3"
+    },
+    "boat": {
+      "voice": "en-US-JennyNeural",
+      "text": "Boat.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "boat.mp3"
+    },
+    "this-boat": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a boat.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-boat.mp3"
+    },
+    "give-boat": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the boat.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-boat.mp3"
+    },
+    "plane": {
+      "voice": "en-US-JennyNeural",
+      "text": "Plane.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "plane.mp3"
+    },
+    "this-plane": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a plane.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-plane.mp3"
+    },
+    "give-plane": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the plane.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-plane.mp3"
+    },
+    "truck": {
+      "voice": "en-US-JennyNeural",
+      "text": "Truck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "truck.mp3"
+    },
+    "this-truck": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a truck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-truck.mp3"
+    },
+    "give-truck": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the truck.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-truck.mp3"
+    },
+    "bus": {
+      "voice": "en-US-JennyNeural",
+      "text": "Bus.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "bus.mp3"
+    },
+    "this-bus": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a bus.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-bus.mp3"
+    },
+    "give-bus": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the bus.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-bus.mp3"
+    },
+    "bike": {
+      "voice": "en-US-JennyNeural",
+      "text": "Bike.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "bike.mp3"
+    },
+    "this-bike": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a bike.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-bike.mp3"
+    },
+    "give-bike": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the bike.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-bike.mp3"
+    },
+    "drum": {
+      "voice": "en-US-JennyNeural",
+      "text": "Drum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "drum.mp3"
+    },
+    "this-drum": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a drum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-drum.mp3"
+    },
+    "give-drum": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the drum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-drum.mp3"
+    },
+    "yo-yo": {
+      "voice": "en-US-JennyNeural",
+      "text": "Yo-yo.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "yo-yo.mp3"
+    },
+    "this-yo-yo": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a yo-yo.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-yo-yo.mp3"
+    },
+    "give-yo-yo": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the yo-yo.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-yo-yo.mp3"
+    },
+    "scooter": {
+      "voice": "en-US-JennyNeural",
+      "text": "Scooter.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "scooter.mp3"
+    },
+    "this-scooter": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a scooter.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-scooter.mp3"
+    },
+    "give-scooter": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the scooter.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-scooter.mp3"
+    },
+    "top": {
+      "voice": "en-US-JennyNeural",
+      "text": "Top.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "top.mp3"
+    },
+    "this-top": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a top.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-top.mp3"
+    },
+    "give-top": {
+      "voice": "en-US-JennyNeural",
+      "text": "Give me the top.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-top.mp3"
+    },
+    "apple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Apple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "apple.mp3"
+    },
+    "this-apple": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is an apple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-apple.mp3"
+    },
+    "give-apple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the apple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-apple.mp3"
+    },
+    "banana": {
+      "voice": "en-US-JennyNeural",
+      "text": "Banana.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "banana.mp3"
+    },
+    "this-banana": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a banana.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-banana.mp3"
+    },
+    "give-banana": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the banana.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-banana.mp3"
+    },
+    "orange": {
+      "voice": "en-US-JennyNeural",
+      "text": "Orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "orange.mp3"
+    },
+    "this-orange": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is an orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-orange.mp3"
+    },
+    "give-orange": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the orange.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-orange.mp3"
+    },
+    "pear": {
+      "voice": "en-US-JennyNeural",
+      "text": "Pear.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "pear.mp3"
+    },
+    "this-pear": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a pear.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-pear.mp3"
+    },
+    "give-pear": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the pear.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-pear.mp3"
+    },
+    "grape": {
+      "voice": "en-US-JennyNeural",
+      "text": "Grape.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "grape.mp3"
+    },
+    "this-grape": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a grape.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-grape.mp3"
+    },
+    "give-grape": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the grape.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-grape.mp3"
+    },
+    "strawberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Strawberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "strawberry.mp3"
+    },
+    "this-strawberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a strawberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-strawberry.mp3"
+    },
+    "give-strawberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the strawberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-strawberry.mp3"
+    },
+    "watermelon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Watermelon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "watermelon.mp3"
+    },
+    "this-watermelon": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a watermelon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-watermelon.mp3"
+    },
+    "give-watermelon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the watermelon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-watermelon.mp3"
+    },
+    "peach": {
+      "voice": "en-US-JennyNeural",
+      "text": "Peach.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "peach.mp3"
+    },
+    "this-peach": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a peach.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-peach.mp3"
+    },
+    "give-peach": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the peach.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-peach.mp3"
+    },
+    "pineapple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Pineapple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "pineapple.mp3"
+    },
+    "this-pineapple": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a pineapple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-pineapple.mp3"
+    },
+    "give-pineapple": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the pineapple.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-pineapple.mp3"
+    },
+    "mango": {
+      "voice": "en-US-JennyNeural",
+      "text": "Mango.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "mango.mp3"
+    },
+    "this-mango": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a mango.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-mango.mp3"
+    },
+    "give-mango": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the mango.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-mango.mp3"
+    },
+    "lemon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Lemon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "lemon.mp3"
+    },
+    "this-lemon": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a lemon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-lemon.mp3"
+    },
+    "give-lemon": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the lemon.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-lemon.mp3"
+    },
+    "cherry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Cherry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "cherry.mp3"
+    },
+    "this-cherry": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a cherry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-cherry.mp3"
+    },
+    "give-cherry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the cherry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-cherry.mp3"
+    },
+    "coconut": {
+      "voice": "en-US-JennyNeural",
+      "text": "Coconut.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "coconut.mp3"
+    },
+    "this-coconut": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a coconut.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-coconut.mp3"
+    },
+    "give-coconut": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the coconut.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-coconut.mp3"
+    },
+    "kiwi": {
+      "voice": "en-US-JennyNeural",
+      "text": "Kiwi.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "kiwi.mp3"
+    },
+    "this-kiwi": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a kiwi.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-kiwi.mp3"
+    },
+    "give-kiwi": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the kiwi.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-kiwi.mp3"
+    },
+    "blueberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Blueberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "blueberry.mp3"
+    },
+    "this-blueberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a blueberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-blueberry.mp3"
+    },
+    "give-blueberry": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the blueberry.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-blueberry.mp3"
+    },
+    "plum": {
+      "voice": "en-US-JennyNeural",
+      "text": "Plum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "plum.mp3"
+    },
+    "this-plum": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a plum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-plum.mp3"
+    },
+    "give-plum": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the plum.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-plum.mp3"
+    },
+    "avocado": {
+      "voice": "en-US-JennyNeural",
+      "text": "Avocado.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "avocado.mp3"
+    },
+    "this-avocado": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is an avocado.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-avocado.mp3"
+    },
+    "give-avocado": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the avocado.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-avocado.mp3"
+    },
+    "papaya": {
+      "voice": "en-US-JennyNeural",
+      "text": "Papaya.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "papaya.mp3"
+    },
+    "this-papaya": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a papaya.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-papaya.mp3"
+    },
+    "give-papaya": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the papaya.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-papaya.mp3"
+    },
+    "dragon-fruit": {
+      "voice": "en-US-JennyNeural",
+      "text": "Dragon fruit.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "dragon-fruit.mp3"
+    },
+    "this-dragon-fruit": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a dragon fruit.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-dragon-fruit.mp3"
+    },
+    "give-dragon-fruit": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the dragon fruit.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-dragon-fruit.mp3"
+    },
+    "lychee": {
+      "voice": "en-US-JennyNeural",
+      "text": "Lychee.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "lychee.mp3"
+    },
+    "this-lychee": {
+      "voice": "en-US-JennyNeural",
+      "text": "This is a lychee.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "this-lychee.mp3"
+    },
+    "give-lychee": {
+      "voice": "en-US-JennyNeural",
+      "text": "Find the lychee.",
+      "rate": "-10%",
+      "pitch": "+0Hz",
+      "file": "give-lychee.mp3"
+    }
+  }
+}
